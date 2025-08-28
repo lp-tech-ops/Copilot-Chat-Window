@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "copilot-chat-window-client-side-solution",
+    "id": "fbdb5571-dc68-493c-a0d6-7f94f8a674fe",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "copilot-chat-window description"
+      },
+      "longDescription": {
+        "default": "copilot-chat-window description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "copilot-chat-window Feature",
+        "description": "The feature that activates elements of the copilot-chat-window solution.",
+        "id": "e1d21f3f-6e89-43a1-a6dd-cebc396e9e3a",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/copilot-chat-window.sppkg"
+  }
+}

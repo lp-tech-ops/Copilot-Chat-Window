@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.18.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "copilot-chat-window",
+    "libraryId": "fbdb5571-dc68-493c-a0d6-7f94f8a674fe",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "copilot-chat-window",
+    "solutionShortDescription": "copilot-chat-window description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
